@@ -1,7 +1,7 @@
-255c7539d8af0d7c27e9fa1e492202c5 *DESCRIPTION
+0f64ee880b730856c736d4613bf5a362 *DESCRIPTION
 e3fb17e27778799835cfbea8f9c859af *LICENSE
 33bb7f250e40547ce9ad812ffd97d6b8 *NAMESPACE
-55f15ce8d5e86907670c74bb606d8492 *R/internal.R
+3e1215c365fce612ba7acca38c2ce327 *R/internal.R
 0491e2713ca4e12cd74fe9a78fc1836d *R/perumammals-data.R
 099c42ac637ef9c281ce9792c7abd218 *R/perumammals_api.R
 117d4b5852e4174a8860f82c061de161 *R/pm_access.R
@@ -12,7 +12,7 @@ b226222dd5349ed8cc59d0e1668a6131 *R/pm_explore.R
 a2df2840ba4ec17dafda0382e73773b8 *R/pm_match.R
 d8e83d62b1f65cc03c1f8174ddb31931 *R/pm_match_helpers.R
 aae465eab6ef45145a5a8ff33b28f10a *R/pm_match_internal.R
-693d13baaf3e8acb54008f79d496fbd3 *README.md
+ad0587075c67c0afdb3e1c4f1a39b487 *README.md
 d54042561b90aafd8a9a202ea63e1e4b *build/partial.rdb
 a8ee3f9dd6d39aed7efbf35a856b2c84 *build/vignette.rds
 6731fe02aac53725c691001d56615987 *data/peru_mammals.rda
@@ -22,13 +22,13 @@ dc8d7d4839f9dbcaf9791de336fae009 *data/peru_mammals_ecoregions_meta.rda
 67fb49473f8908b6c2070c6cecc2e792 *inst/CITATION
 2dbe531afbd47f57d78628dbac707a74 *inst/doc/art-logo.R
 a3a2b72b0e76ea4857b5abb6db73908c *inst/doc/art-logo.Rmd
-c6e8a7844bde9a91a4796b0d20325cc8 *inst/doc/art-logo.html
+a5bf6bf37309e4d2b74a0c7d2b9166f3 *inst/doc/art-logo.html
 147a6975bd05dd8ce01cb55c5c4d0069 *inst/doc/getting_started.R
 e85098cd4e741134c1989d340a3e8df6 *inst/doc/getting_started.Rmd
-f977d2135d2efe1b7232155fadbf71c1 *inst/doc/getting_started.html
+b86251c13703b57f52b871d17efc4ab8 *inst/doc/getting_started.html
 ad8901c8700b15fa361ce71c4cbd9e0e *inst/doc/vignette.R
 66a4803de281d1ff0dc8784a36a78be7 *inst/doc/vignette.Rmd
-64c73db3d49d7421dd95f11fecddf2e6 *inst/doc/vignette.html
+8dab297cdc0f2cf81e4fbf4289bec706 *inst/doc/vignette.html
 9fb4a91fc57051e29cb1e426bef3b9d0 *man/check_backbone_update.Rd
 9bf9b0a2140f58e5c96fd16838b624c8 *man/direct_match.Rd
 92e27462f14da721ff56edbf583d5db2 *man/dot-attach_metadata_peru.Rd
@@ -51,8 +51,6 @@ c62d9aafa310454a83f77711d9af5f12 *man/dot-join_database_info_peru.Rd
 7ad96be2d68a120cc5da9c80ca79aefa *man/dot-load_target_peru.Rd
 3be553c464838157da46619fdd5233f5 *man/dot-map_dfr_progress.Rd
 55e776835b4998b2e058a6a6ac69b392 *man/dot-names_standardize.Rd
-a9bb442bb37ac25e1439f35890336a7c *man/dot-onAttach.Rd
-ef4cfcfb35bcf18b3c3c521d3b74ffbe *man/dot-onLoad.Rd
 f6cb9cc290d82f3e67e8539227adaa13 *man/dot-pipeline_nodes_peru.Rd
 202b5427aca617b561958132baa404f0 *man/dot-splist_classify.Rd
 5e447df2c50ca1dd45881604df37236c *man/dot-split_valid_invalid_peru.Rd
@@ -62,7 +60,7 @@ d56102e95ce390673ff3d1cb49be4201 *man/dot-validate_inputs_peru.Rd
 f3b10c29474e085f4da8808a4d8db773 *man/dot-validate_target_schema_peru.Rd
 0ef5d9605d85074bfd114c2741a56f59 *man/figures/README-unnamed-chunk-2-1.png
 9c2bc4decfa41335376eea27d848ea3f *man/figures/README-unnamed-chunk-3-1.png
-494b195a8065e80cc4766540c7db495e *man/figures/logo_perumammals.png
+c1fa39b18d4c300dce867358e0d02b19 *man/figures/logo_perumammals.png
 c75f688c35f20b3c1c3dca08d9b10bd6 *man/found_in_peru.Rd
 36b75448305a0d70af2bcac7277e9e00 *man/fuzzy_match_genus.Rd
 b55d0f68562803d4df0c41057b84403e *man/fuzzy_match_species_within_genus.Rd
@@ -88,7 +86,6 @@ f2fe82a4da4b43f02e90fc5e885e0ccd *man/pm_list_families.Rd
 ace7aee979dacf5933330c4e3d8a599f *man/pm_list_genera.Rd
 be17d94bce94c6285f61ada160b6bf81 *man/pm_list_orders.Rd
 9c5b9d8ad9b1542607128e9a5e57d933 *man/pm_species.Rd
-d8c33e3ee850a1fc76a7ddeafd8656b2 *man/show_progress.Rd
 21c7bc7a5b7cdfbec505b28c06241d79 *man/validate_peru_mammals.Rd
 7fc2e2f5f36c8bbbacf9520ba53092c8 *tests/testthat.R
 d62bc6498fafe97773811c6e217f8809 *tests/testthat/test-internal_match.R
